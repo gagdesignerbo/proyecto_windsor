@@ -1,119 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Pagina en construccion</title>
-		<style>
-			body {
-				background-color: #f5f5f5;
-				margin-top: 8%;
-				color: #5d5d5d;
-				font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
-					"Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
-					"Noto Color Emoji";
-				text-shadow: 0px 1px 1px rgba(255, 255, 255, 0.75);
-				text-align: center;
-			}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="sources/logo.png" />
+  <title>TE WINSOR CON CLAVO DE OLOR Y CANELA || Proyecto Windsor</title>
+    <link rel="stylesheet" href="sources/css/style.css">
+</head>
+<body>
 
-			h1 {
-				font-size: 2.45em;
-				font-weight: 700;
-				color: #5d5d5d;
-				letter-spacing: -0.02em;
-				margin-bottom: 30px;
-				margin-top: 30px;
-			}
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Windsor Reels">
+            <img class="brand-logo" src="sources/logo.png" alt="Windsor Reels">
+        </a>
+        <p class="header-description">Descubre momentos, ideas y creatividad en movimiento.</p>
+    </header>
 
-			.container {
-				width: 100%;
-				margin-right: auto;
-				margin-left: auto;
-			}
+    <div class="reels-container">
+        <!-- Reel 1 -->
+        <div class="reel-card">
+            <video class="reel-video" src="sources/VID-20260729-WA0001.mp4" loop muted></video>
+            <div class="reel-controls">
+                <button class="control-button play-button" type="button" aria-label="Pausar video">❚❚</button>
+                <button class="control-button sound-button" type="button" aria-label="Activar sonido">🔇</button>
+            </div>
+            <div class="reel-info">
+                <div class="reel-author">
+                    <img src="sources/logo.png" alt="Windsor">
+                    <span>Windsor</span>
+                </div>
+                <h3>El secreto de la tradición</h3>
+                <p>Disfruta el sabor cálido del Té Windsor con canela y clavo de olor. #SaborWindsor #Tradición</p>
+            </div>
+        </div>
 
-			.animate__animated {
-				animation-duration: 1s;
-				animation-fill-mode: both;
-			}
+        <!-- Reel 2 -->
+        <div class="reel-card">
+            <video class="reel-video" src="sources/VID-20260729-WA0000.mp4" loop muted></video>
+            <div class="reel-controls">
+                <button class="control-button play-button" type="button" aria-label="Pausar video">❚❚</button>
+                <button class="control-button sound-button" type="button" aria-label="Activar sonido">🔇</button>
+            </div>
+            <div class="reel-info">
+                <div class="reel-author">
+                    <img src="sources/logo.png" alt="Windsor">
+                    <span>Windsor</span>
+                </div>
+                <h3>Una taza que envuelve</h3>
+                <p>Aroma intenso, ingredientes naturales y el sabor que reconforta en cada sorbo. #TéWindsor</p>
+            </div>
+        </div>
+        <!-- Reel 3 -->
+        <div class="reel-card">
+            <video class="reel-video" src="sources/VID-20260728-WA0022.mp4" loop muted></video>
+            <div class="reel-controls">
+                <button class="control-button play-button" type="button" aria-label="Pausar video">❚❚</button>
+                <button class="control-button sound-button" type="button" aria-label="Activar sonido">🔇</button>
+            </div>
+            <div class="reel-info">
+                <div class="reel-author">
+                    <img src="sources/logo.png" alt="Windsor">
+                    <span>Windsor</span>
+                </div>
+                <h3>Comparte la magia del sabor</h3>
+                <p>130 sobres para preparar momentos especiales con el auténtico sabor del té Windsor. #MomentosWindsor</p>
+            </div>
+        </div>
+    </div>
 
-			.animate__fadeIn {
-				animation-name: fadeIn;
-			}
-
-			.info {
-				color: #5594cf;
-				fill: #5594cf;
-			}
-
-			.error {
-				color: #c92127;
-				fill: #c92127;
-			}
-
-			.warning {
-				color: #ffcc33;
-				fill: #ffcc33;
-			}
-
-			.success {
-				color: #5aba47;
-				fill: #5aba47;
-			}
-
-			.icon-large {
-				height: 132px;
-				width: 132px;
-			}
-
-			.description-text {
-				color: #707070;
-				letter-spacing: -0.01em;
-				font-size: 1.25em;
-				line-height: 20px;
-			}
-
-			.footer {
-				margin-top: 40px;
-				font-size: 0.7em;
-			}
-
-			.animate__delay-1s {
-				animation-delay: 1s;
-			}
-
-			@keyframes fadeIn {
-				from {
-					opacity: 0;
-				}
-				to {
-					opacity: 1;
-				}
-			}
-		</style>
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<div class="animate__animated animate__fadeIn">
-						<svg
-							class="warning icon-large fa-hard-hat"
-							xmlns="http://www.w3.org/2000/svg"
-							viewBox="0 0 512 512"
-						>
-							<path
-								d="M480 288c0-80.25-49.28-148.92-119.19-177.62L320 192V80a16 16 0 0 0-16-16h-96a16 16 0 0 0-16 16v112l-40.81-81.62C81.28 139.08 32 207.75 32 288v64h448zm16 96H16a16 16 0 0 0-16 16v32a16 16 0 0 0 16 16h480a16 16 0 0 0 16-16v-32a16 16 0 0 0-16-16z"
-							></path>
-						</svg>
-					</div>
-					<h1 class="animate__animated animate__fadeIn">¡Estamos trabajando en ello!</h1>
-					<div class="description-text animate__animated animate__fadeIn animate__delay-1s">
-						<p>Este sitio está actualmente en construcción.</p>
-						<p>Por favor, revise luego.</p>
-						<section class="footer"><strong>Dominio: </strong>proyecto_windsor.gagdesigner.site</section>
-					</div>
-				</div>
-			</div>
-		</div>
-	</body>
+    <script src="sources/js/script.js"></script>
+</body>
 </html>
